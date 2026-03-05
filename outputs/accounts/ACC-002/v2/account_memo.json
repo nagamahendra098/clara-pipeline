@@ -1,0 +1,67 @@
+{
+  "account_id": "ACC-002",
+  "version": "v2",
+  "extracted_at": "2026-03-05T05:46:14.995622+00:00",
+  "source": "demo_call + onboarding_call",
+  "company_name": "SafeGuard Alarm Systems",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "08:00",
+    "end": "17:00",
+    "timezone": "Pacific"
+  },
+  "office_address": "331 Commerce Drive, Sacramento, CA 95815",
+  "services_supported": [
+    "Commercial alarm installation",
+    "Residential alarm installation",
+    "System monitoring",
+    "Maintenance and testing",
+    "False alarm response coordination"
+  ],
+  "emergency_definition": [
+    "Verified alarm activation with customer confirmation of intrusion or fire",
+    "Customer actively in danger",
+    "System failure causing continuous audible alarm that cannot be silenced"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "Central station dispatch",
+    "phone_numbers": [
+      "916-555-0177"
+    ],
+    "order": [
+      "Central station dispatch"
+    ],
+    "fallback": "Tell the caller: 'If this is a life-safety emergency, please hang up and call 911 immediately. Otherwise, stay on the line and I'll log your information for immediate callback.'"
+  },
+  "non_emergency_routing_rules": {
+    "action": "Collect information and log for callback next business day",
+    "collect_fields": [
+      "Name",
+      "Account number",
+      "Callback number",
+      "Description"
+    ],
+    "notes": "Do not transfer to central station"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 10,
+    "retries": null,
+    "fail_message": "Wait 20 seconds then go to fallback"
+  },
+  "integration_constraints": [
+    "Do not touch Alarm.com",
+    "Log to internal Google Sheet only"
+  ],
+  "after_hours_flow_summary": "Collect information and log for callback next business day",
+  "office_hours_flow_summary": "Transfer to central station dispatch",
+  "questions_or_unknowns": [
+    "System test calls handling - do not transfer to central station, just collect information and log"
+  ],
+  "notes": "System test calls - do not transfer to central station"
+}

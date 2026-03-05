@@ -1,0 +1,207 @@
+{
+  "name": "Clara Pipeline - Demo + Onboarding",
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Read Demo Transcript",
+      "type": "n8n-nodes-base.readBinaryFile",
+      "typeVersion": 1,
+      "position": [
+        460,
+        300
+      ],
+      "parameters": {
+        "filePath": "={{ $json.transcript_path }}"
+      }
+    },
+    {
+      "id": "3",
+      "name": "Extract Account Data (Groq LLM)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        680,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "headers": {
+          "entries": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "body": {
+          "mode": "json",
+          "jsonBody": {
+            "model": "llama-3.3-70b-versatile",
+            "temperature": 0.1,
+            "max_tokens": 2048,
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are a data extraction AI for Clara Answers. Extract only explicitly stated information. Return valid JSON only."
+              },
+              {
+                "role": "user",
+                "content": "={{ 'Extract account data from this transcript: ' + $json.transcript_text }}"
+              }
+            ]
+          }
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "4",
+      "name": "Parse Extracted JSON",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const raw = items[0].json.choices[0].message.content;\nconst clean = raw.replace(/```json|```/g, '').trim();\nconst start = clean.indexOf('{');\nconst end = clean.lastIndexOf('}') + 1;\nconst parsed = JSON.parse(clean.slice(start, end));\nreturn [{ json: { ...parsed, account_id: items[0].json.account_id, version: 'v1', extracted_at: new Date().toISOString(), source: 'demo_call' } }];"
+      }
+    },
+    {
+      "id": "5",
+      "name": "Generate Agent Prompt",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        1120,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "body": {
+          "mode": "json",
+          "jsonBody": {
+            "model": "llama-3.3-70b-versatile",
+            "temperature": 0.2,
+            "max_tokens": 3000,
+            "messages": [
+              {
+                "role": "system",
+                "content": "You generate Retell AI agent system prompts."
+              },
+              {
+                "role": "user",
+                "content": "={{ 'Generate a Clara Answers agent prompt for: ' + JSON.stringify($json) }}"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "6",
+      "name": "Save v1 Outputs",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1340,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// In production: write to Supabase/Airtable/file system\n// For local demo: return structured output\nconst memo = items[0].json;\nreturn [{ json: { status: 'v1_created', account_id: memo.account_id, memo_path: `outputs/accounts/${memo.account_id}/v1/account_memo.json`, open_questions: (memo.questions_or_unknowns || []).length } }];"
+      }
+    },
+    {
+      "id": "7",
+      "name": "Pipeline B: Apply Onboarding Patch",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1120,
+        500
+      ],
+      "parameters": {
+        "jsCode": "// Deep merge v1 memo with onboarding patch\n// Nulls in patch do not overwrite existing values\nfunction deepMerge(base, patch) {\n  const merged = JSON.parse(JSON.stringify(base));\n  const changes = [];\n  for (const [key, newVal] of Object.entries(patch)) {\n    if (['account_id','version','extracted_at','source'].includes(key)) continue;\n    if (newVal === null || (Array.isArray(newVal) && newVal.length === 0)) continue;\n    if (typeof newVal === 'object' && !Array.isArray(newVal) && typeof merged[key] === 'object') {\n      const [sub, subChanges] = deepMerge(merged[key] || {}, newVal);\n      merged[key] = sub;\n      changes.push(...subChanges.map(c => `${key}.${c}`));\n    } else if (JSON.stringify(newVal) !== JSON.stringify(merged[key])) {\n      merged[key] = newVal;\n      changes.push(`'${key}' updated`);\n    }\n  }\n  return [merged, changes];\n}\nconst v1 = items[0].json.v1_memo;\nconst patch = items[0].json.onboarding_patch;\nconst [v2, changes] = deepMerge(v1, patch);\nv2.version = 'v2';\nreturn [{ json: { v2_memo: v2, changes } }];"
+      }
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Read Demo Transcript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Demo Transcript": {
+      "main": [
+        [
+          {
+            "node": "Extract Account Data (Groq LLM)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Account Data (Groq LLM)": {
+      "main": [
+        [
+          {
+            "node": "Parse Extracted JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Extracted JSON": {
+      "main": [
+        [
+          {
+            "node": "Generate Agent Prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Agent Prompt": {
+      "main": [
+        [
+          {
+            "node": "Save v1 Outputs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "description": "Clara Answers: Demo \u2192 v1 Agent, Onboarding \u2192 v2 Agent. Uses Groq free tier for LLM calls."
+  }
+}

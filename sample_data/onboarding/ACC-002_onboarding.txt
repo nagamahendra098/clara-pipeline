@@ -1,0 +1,50 @@
+ONBOARDING CALL TRANSCRIPT — ACC-002
+Company: SafeGuard Alarm Systems
+Date: 2024-11-29
+Participants: Onboarding Specialist, Dana Reyes
+
+Specialist: Hi Dana. Let's lock in the configuration for SafeGuard.
+
+Dana: Sounds good.
+
+Specialist: Business hours confirmed as Monday through Friday eight to five Pacific?
+
+Dana: Correct. Eight AM to five PM, Pacific time.
+
+Specialist: Office address?
+
+Dana: Three-thirty-one Commerce Drive, Sacramento, CA 95815.
+
+Specialist: Services?
+
+Dana: Commercial alarm installation, residential alarm installation, system monitoring, maintenance and testing, and false alarm response coordination.
+
+Specialist: Emergency definitions?
+
+Dana: Verified alarm activation with customer confirmation of intrusion or fire. Customer actively in danger. System failure causing continuous audible alarm that cannot be silenced.
+
+Specialist: Emergency routing?
+
+Dana: Our central station dispatch. Number is 916-555-0177. This is a 24/7 line — it will always answer. No timeout needed on that one.
+
+Specialist: What if it doesn't answer?
+
+Dana: Tell the caller: "If this is a life-safety emergency, please hang up and call 911 immediately. Otherwise, stay on the line and I'll log your information for immediate callback."
+
+Specialist: Non-emergency after-hours?
+
+Dana: Collect name, account number if they have it, callback number, and description. Log it and confirm we'll call back next business day.
+
+Specialist: Any software integration constraints?
+
+Dana: We don't want Alarm.com touched by the AI at all. Any logging should go to our internal Google Sheet only. We're not ready for deeper integration yet.
+
+Specialist: Transfer timeout?
+
+Dana: No timeout needed for the central station — they always pick up within 10 seconds. If for some reason the call fails technically, wait 20 seconds then go to fallback.
+
+Specialist: Anything else?
+
+Dana: System test calls — if someone says they're calling to test their alarm system, do not transfer to central station. Just collect their name, account number, and log it.
+
+END OF TRANSCRIPT

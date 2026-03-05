@@ -1,0 +1,60 @@
+{
+  "account_id": "ACC-002",
+  "version": "v1",
+  "extracted_at": "2026-03-05T05:46:08.003502+00:00",
+  "source": "demo_call",
+  "company_name": "SafeGuard Alarm Systems",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "08:00",
+    "end": "17:00",
+    "timezone": "Pacific"
+  },
+  "office_address": "Sacramento, California",
+  "services_supported": [
+    "alarm installation",
+    "alarm monitoring"
+  ],
+  "emergency_definition": [
+    "verified alarm activation",
+    "lockout with active alarm"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": null,
+    "phone_numbers": [
+      "central station dispatch number"
+    ],
+    "order": [
+      "central station dispatch"
+    ],
+    "fallback": "call 911 if life safety emergency"
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect account number and callback",
+    "collect_fields": [
+      "account number"
+    ],
+    "notes": "nuisance calls for system testing"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retries": null,
+    "fail_message": null
+  },
+  "integration_constraints": [
+    "Alarm.com"
+  ],
+  "after_hours_flow_summary": "take message",
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "central station dispatch number",
+    "Alarm.com integration"
+  ],
+  "notes": null
+}

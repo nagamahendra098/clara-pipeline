@@ -1,0 +1,63 @@
+{
+  "account_id": "ACC-005",
+  "version": "v1",
+  "extracted_at": "2026-03-05T05:46:11.974043+00:00",
+  "source": "demo_call",
+  "company_name": "AquaShield Sprinkler Co.",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "07:30",
+    "end": "17:00",
+    "timezone": "Eastern"
+  },
+  "office_address": "Roswell, Georgia",
+  "services_supported": [
+    "sprinkler"
+  ],
+  "emergency_definition": [
+    "Active sprinkler discharge",
+    "water damage from a broken head",
+    "failed backflow preventer causing water pressure loss",
+    "main drain issues",
+    "wet system issue"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": null,
+    "phone_numbers": [
+      "770-555-0198",
+      "770-555-0254"
+    ],
+    "order": [
+      "primary",
+      "backup"
+    ],
+    "fallback": "dispatch has been paged and someone will call within fifteen minutes"
+  },
+  "non_emergency_routing_rules": {
+    "action": null,
+    "collect_fields": [],
+    "notes": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retries": null,
+    "fail_message": null
+  },
+  "integration_constraints": [
+    "never create a sprinkler job directly from a call",
+    "hospital accounts need to be flagged separately"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "Software integrations specifics",
+    "call recording data handling"
+  ],
+  "notes": null
+}

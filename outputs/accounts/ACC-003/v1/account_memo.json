@@ -1,0 +1,60 @@
+{
+  "account_id": "ACC-003",
+  "version": "v1",
+  "extracted_at": "2026-03-05T05:46:09.354627+00:00",
+  "source": "demo_call",
+  "company_name": "ProTech HVAC Services",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "start": "07:00",
+    "end": "18:00",
+    "timezone": "Eastern"
+  },
+  "office_address": null,
+  "services_supported": [
+    "HVAC"
+  ],
+  "emergency_definition": [
+    "no heat in winter",
+    "no AC in summer",
+    "carbon monoxide detector going off",
+    "complete system failures in commercial buildings"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "James",
+    "phone_numbers": [
+      "404-555-0192"
+    ],
+    "order": [
+      "James"
+    ],
+    "fallback": null
+  },
+  "non_emergency_routing_rules": {
+    "action": null,
+    "collect_fields": [],
+    "notes": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retries": null,
+    "fail_message": null
+  },
+  "integration_constraints": [
+    "ServiceTitan"
+  ],
+  "after_hours_flow_summary": "handle after-hours calls professionally",
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "setup for lead tech Dave",
+    "automatic ticket creation in ServiceTitan"
+  ],
+  "notes": "service area: Metro Atlanta \u2014 Fulton, DeKalb, Cobb, Gwinnett counties"
+}

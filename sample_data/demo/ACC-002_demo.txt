@@ -1,0 +1,34 @@
+DEMO CALL TRANSCRIPT — ACC-002
+Company: SafeGuard Alarm Systems
+Date: 2024-11-15
+Participants: Sales Rep (Clara Team), Dana Reyes (Office Manager)
+
+Sales Rep: Hi Dana, thanks for the time today. Tell me about SafeGuard's current call handling situation.
+
+Dana: We're an alarm contractor. We do commercial and residential alarm installation and monitoring. The problem is overnight and weekend calls. We get a lot of false alarm calls, panic button activations, things like that. Our office staff manually handles everything and it's burning people out.
+
+Sales Rep: What would you consider a true emergency for your business?
+
+Dana: A verified alarm activation — especially if the customer says there's an actual intruder or fire. Also if a customer is locked out of their system and it's actively alarming, that's urgent. Routine stuff like "I need my battery replaced" — not urgent.
+
+Sales Rep: Do you have an on-call line for emergencies?
+
+Dana: Yes, we have a central station dispatch number. That's who handles actual alarm responses. For general after-hours inquiries, we just want a message taken.
+
+Sales Rep: What are your business hours?
+
+Dana: Monday through Friday, eight AM to five PM, Pacific time. We're based in Sacramento, California.
+
+Sales Rep: Any software integrations we should know about?
+
+Dana: We use a system called Alarm.com for monitoring. I don't know if you integrate with that yet.
+
+Sales Rep: We'll look into it. If not, we can at minimum log the call details. What happens if your dispatch line doesn't answer?
+
+Dana: They always answer — it's a 24/7 central station. But if for some weird reason it didn't, we'd want the caller told to call 911 if it's a life safety emergency.
+
+Sales Rep: Makes sense. Anything else?
+
+Dana: We get a lot of nuisance calls — people calling to test their systems. That's non-emergency, just collect their account number and callback.
+
+END OF TRANSCRIPT

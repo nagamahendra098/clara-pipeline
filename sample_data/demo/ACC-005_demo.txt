@@ -1,0 +1,32 @@
+DEMO CALL TRANSCRIPT — ACC-005
+Company: AquaShield Sprinkler Co.
+Date: 2024-11-20
+Participants: Sales Rep (Clara Team), Tom Valez (Service Manager)
+
+Sales Rep: Tom, great to chat. Tell me about AquaShield.
+
+Tom: We're a sprinkler contractor. Mostly commercial properties — office parks, warehouses, hospitals. Hospitals are our biggest clients. When a sprinkler goes off in a hospital, that is a full blown emergency — we need to be there in under an hour.
+
+Sales Rep: What are your emergency triggers?
+
+Tom: Active sprinkler discharge, water damage from a broken head, failed backflow preventer causing water pressure loss, main drain issues. For hospitals specifically, any report of a wet system issue is treated as critical regardless.
+
+Sales Rep: How do you route emergencies?
+
+Tom: We have a dedicated emergency response team. The main line is 770-555-0198. Backup is 770-555-0254. If neither answers, we want the caller told that dispatch has been paged and someone will call within fifteen minutes.
+
+Sales Rep: Business hours?
+
+Tom: Monday through Friday, seven-thirty to five. Eastern. We're in Roswell, Georgia.
+
+Sales Rep: Software integrations?
+
+Tom: ServiceTrade. This is important — we have very specific ServiceTrade rules. Never ever create a sprinkler job directly from a call. And hospital accounts need to be flagged separately, never routed through general dispatch.
+
+Sales Rep: We'll make sure to capture all of that during onboarding. Any other constraints?
+
+Tom: Call recordings. Our clients sometimes request them for insurance purposes. I need to know if calls are recorded.
+
+Sales Rep: They are — we'll go over data handling during onboarding.
+
+END OF TRANSCRIPT

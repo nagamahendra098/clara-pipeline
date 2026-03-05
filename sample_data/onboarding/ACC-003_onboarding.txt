@@ -1,0 +1,42 @@
+ONBOARDING CALL TRANSCRIPT — ACC-003
+Company: ProTech HVAC Services
+Date: 2024-11-30
+Participants: Onboarding Specialist, James Thornton
+
+Specialist: Hi James, let's configure ProTech HVAC. Starting with business hours.
+
+James: Monday through Saturday, seven AM to six PM, Eastern.
+
+Specialist: Office address?
+
+James: I operate out of my home for now. Use the service area for reference — Metro Atlanta. Don't publish my home address.
+
+Specialist: Noted — we'll leave office address blank. Services?
+
+James: HVAC installation, residential and commercial. Heating repair, AC repair, preventive maintenance, duct cleaning, emergency service calls.
+
+Specialist: Emergency definitions?
+
+James: No heat when outdoor temps are below 40 degrees Fahrenheit. No cooling when indoor temps are above 90 degrees Fahrenheit. Carbon monoxide detector triggered. Complete system failure in a commercial building. Any call involving elderly, infant, or medically vulnerable occupants.
+
+Specialist: Emergency routing?
+
+James: My cell — 404-555-0192. If I don't answer in 60 seconds, try my lead tech Dave at 404-555-0388.
+
+Specialist: What if Dave doesn't answer either?
+
+James: Tell the caller: "I'm so sorry I couldn't reach our on-call technician. Your information has been logged as a priority and someone will call you within thirty minutes." Then text me.
+
+Specialist: Non-emergency after-hours?
+
+James: Collect name, address, phone, and description. Schedule a call back for next business day.
+
+Specialist: ServiceTitan constraints?
+
+James: Don't auto-create jobs from calls. I review all jobs before they go into ServiceTitan. Clara should just log the inquiry.
+
+Specialist: Anything else?
+
+James: The service area message. If they're outside Metro Atlanta — Fulton, DeKalb, Cobb, Gwinnett, Clayton, Fayette counties — tell them politely we don't currently service their area and suggest they search for a local HVAC provider.
+
+END OF TRANSCRIPT

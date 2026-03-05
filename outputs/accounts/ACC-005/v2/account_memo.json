@@ -1,0 +1,76 @@
+{
+  "account_id": "ACC-005",
+  "version": "v2",
+  "extracted_at": "2026-03-05T05:46:19.670487+00:00",
+  "source": "demo_call + onboarding_call",
+  "company_name": "AquaShield Sprinkler Co.",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "start": "07:30",
+    "end": "17:00",
+    "timezone": "Eastern"
+  },
+  "office_address": "1205 Holcomb Bridge Road, Roswell, GA 30076",
+  "services_supported": [
+    "Commercial fire sprinkler installation",
+    "sprinkler inspection and testing",
+    "backflow preventer installation and testing",
+    "wet and dry system maintenance",
+    "fire pump testing",
+    "hospital system specialization"
+  ],
+  "emergency_definition": [
+    "Active sprinkler discharge anywhere",
+    "Broken sprinkler head with water flow",
+    "Backflow preventer failure causing system pressure loss",
+    "Main drain malfunction",
+    "any wet system anomaly",
+    "any pressure reading outside normal range",
+    "any activation regardless of cause"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": null,
+    "phone_numbers": [
+      "770-555-0198",
+      "770-555-0254"
+    ],
+    "order": [
+      "770-555-0198",
+      "770-555-0254"
+    ],
+    "fallback": "Our dispatch team has been paged and a technician will contact you within fifteen minutes"
+  },
+  "non_emergency_routing_rules": {
+    "action": "Collect name, site address, description, and callback number. Confirm next-business-day follow-up",
+    "collect_fields": [
+      "name",
+      "site address",
+      "description",
+      "callback number"
+    ],
+    "notes": "Route hospital after-hours calls to the emergency line even if the caller says it's non-urgent"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 45,
+    "retries": 2,
+    "fail_message": "Our dispatch team has been paged and a technician will contact you within fifteen minutes"
+  },
+  "integration_constraints": [
+    "Never create a sprinkler job from a phone call",
+    "All jobs go through the office team",
+    "Flag hospital accounts with tag 'HOSPITAL-PRIORITY' in the log"
+  ],
+  "after_hours_flow_summary": "Route hospital after-hours calls to the emergency line, collect name, site address, description, and callback number for non-emergency",
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "Call recordings confirmation for insurance compliance"
+  ],
+  "notes": "Written documentation for call recordings required"
+}

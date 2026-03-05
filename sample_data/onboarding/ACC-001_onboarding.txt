@@ -1,0 +1,50 @@
+ONBOARDING CALL TRANSCRIPT — ACC-001
+Company: Pinnacle Fire Protection, Inc.
+Date: 2024-11-28
+Participants: Onboarding Specialist (Clara Team), Mike Hartley (Operations Manager)
+
+Specialist: Hi Mike, this is the configuration call for Pinnacle Fire. We'll go through each field in detail. Let's start with business hours.
+
+Mike: Business hours are Monday through Friday, seven-thirty AM to five PM, Eastern time.
+
+Specialist: Perfect. Office address?
+
+Mike: Four twenty-two Industrial Blvd, Atlanta, GA 30318.
+
+Specialist: Services supported?
+
+Mike: Fire sprinkler systems, fire alarm systems, suppression systems, annual inspections, and new installation.
+
+Specialist: Emergency definitions — what should Clara treat as an emergency?
+
+Mike: Active sprinkler discharge or leak, fire alarm activation that can't be silenced remotely, suppression system discharge, reports of smoke or visible fire at a client site.
+
+Specialist: Emergency routing. Who does Clara call first?
+
+Mike: The on-call dispatcher cell. That number is 404-555-0147. If no answer after 45 seconds, try the backup line at 404-555-0263.
+
+Specialist: And if both fail?
+
+Mike: Clara tells the caller "I've paged our emergency dispatch team and someone will call you back within ten minutes." Then the event is logged in ServiceTrade automatically.
+
+Specialist: Non-emergency routing after hours?
+
+Mike: Collect name, phone number, property address, and a brief description of the issue. Tell them someone will call back during business hours.
+
+Specialist: ServiceTrade constraints?
+
+Mike: Yes — never create a sprinkler job directly from a call. All sprinkler jobs must be initiated by our office team after review. For fire alarm jobs, those can be auto-created in ServiceTrade with job type equals emergency fire alarm.
+
+Specialist: Transfer timeout?
+
+Mike: Forty-five seconds. Then go to fallback.
+
+Specialist: Anything else?
+
+Mike: One thing — if a caller mentions a hospital or healthcare facility, that automatically escalates to emergency regardless of what they describe. Hospitals are always priority.
+
+Specialist: Got it. Any remaining questions or items?
+
+Mike: No, I think that covers it. Let's go live.
+
+END OF TRANSCRIPT

@@ -1,0 +1,29 @@
+{
+  "account_id": "ACC-003",
+  "from_version": "v1",
+  "to_version": "v2",
+  "updated_at": "2026-03-05T05:46:16.474220+00:00",
+  "change_count": 13,
+  "changes": [
+    "'services_supported': [1 item(s)] \u2192 [6 item(s)]",
+    "'emergency_definition': [4 item(s)] \u2192 [5 item(s)]",
+    "emergency_routing_rules.'phone_numbers': [1 item(s)] \u2192 [2 item(s)]",
+    "emergency_routing_rules.'order': [1 item(s)] \u2192 [2 item(s)]",
+    "emergency_routing_rules.'fallback': null \u2192 Text James",
+    "non_emergency_routing_rules.'action': null \u2192 Schedule a call back for next business day",
+    "non_emergency_routing_rules.'collect_fields': [0 item(s)] \u2192 [4 item(s)]",
+    "call_transfer_rules.'timeout_seconds': null \u2192 60",
+    "call_transfer_rules.'fail_message': null \u2192 I'm so sorry I couldn't reach our on-call technician. Your information has been \u2026",
+    "'integration_constraints': [1 item(s)] \u2192 [1 item(s)]",
+    "'after_hours_flow_summary': handle after-hours calls professionally \u2192 Collect information and schedule a call back for next business day",
+    "'questions_or_unknowns': [2 item(s)] \u2192 [1 item(s)]",
+    "'notes': service area: Metro Atlanta \u2014 Fulton, DeKalb, Cobb, Gwinnett counties \u2192 Service area includes Fulton, DeKalb, Cobb, Gwinnett, Clayton, Fayette counties"
+  ],
+  "questions_resolved": [
+    "setup for lead tech Dave",
+    "automatic ticket creation in ServiceTitan"
+  ],
+  "questions_remaining": [
+    "Service area message for counties not listed"
+  ]
+}

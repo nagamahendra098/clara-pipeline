@@ -1,0 +1,30 @@
+DEMO CALL TRANSCRIPT — ACC-004
+Company: Apex Electrical Contractors
+Date: 2024-11-19
+Participants: Sales Rep (Clara Team), Sandra Kim (Operations Director)
+
+Sales Rep: Hi Sandra. Tell me about Apex's situation.
+
+Sandra: We're a commercial electrical contractor. Mostly industrial clients — factories, warehouses, data centers. When something goes wrong electrically in a data center at two in the morning, our clients expect us to pick up. Right now we have a pager system which is ancient and unreliable.
+
+Sales Rep: What's an electrical emergency in your world?
+
+Sandra: Power outages at client sites. Panel faults. Anything involving safety — exposed wires, electrical fires, breaker failures causing shutdowns. Data center UPS failures — those are always critical.
+
+Sales Rep: How do you currently route those emergency calls?
+
+Sandra: We have three senior electricians who are on a weekly rotation. The on-call electrician carries the emergency phone. Number is 678-555-0341. If they don't answer within 30 seconds, it should try our backup dispatcher at 678-555-0287.
+
+Sales Rep: Got it. Business hours?
+
+Sandra: Seven to five, Monday through Friday. Eastern time. We're in Marietta, Georgia. Our office address is 1450 Powers Ferry Road, Marietta, GA 30067.
+
+Sales Rep: Any integration constraints?
+
+Sandra: We use Procore for project management. Definitely don't want any calls automatically creating entries in Procore — that has to be done manually by our PM team.
+
+Sales Rep: Noted. Anything else flagged for onboarding?
+
+Sandra: Timeout logic — if a transfer fails. And what exactly the AI should say. That's important for our data center clients who are very professional.
+
+END OF TRANSCRIPT

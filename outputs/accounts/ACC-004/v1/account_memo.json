@@ -1,0 +1,63 @@
+{
+  "account_id": "ACC-004",
+  "version": "v1",
+  "extracted_at": "2026-03-05T05:46:10.735354+00:00",
+  "source": "demo_call",
+  "company_name": "Apex Electrical Contractors",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "07:00",
+    "end": "17:00",
+    "timezone": "Eastern"
+  },
+  "office_address": "1450 Powers Ferry Road, Marietta, GA 30067",
+  "services_supported": [
+    "electrical"
+  ],
+  "emergency_definition": [
+    "power outages",
+    "panel faults",
+    "exposed wires",
+    "electrical fires",
+    "breaker failures",
+    "data center UPS failures"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": null,
+    "phone_numbers": [
+      "678-555-0341",
+      "678-555-0287"
+    ],
+    "order": [
+      "primary",
+      "backup"
+    ],
+    "fallback": null
+  },
+  "non_emergency_routing_rules": {
+    "action": null,
+    "collect_fields": [],
+    "notes": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "retries": null,
+    "fail_message": null
+  },
+  "integration_constraints": [
+    "no automatic Procore entries"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "timeout logic",
+    "AI script for data center clients"
+  ],
+  "notes": null
+}

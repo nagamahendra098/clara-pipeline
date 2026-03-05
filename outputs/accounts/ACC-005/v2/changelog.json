@@ -1,0 +1,32 @@
+{
+  "account_id": "ACC-005",
+  "from_version": "v1",
+  "to_version": "v2",
+  "updated_at": "2026-03-05T05:46:19.670487+00:00",
+  "change_count": 16,
+  "changes": [
+    "business_hours.'days': [5 item(s)] \u2192 [6 item(s)]",
+    "'office_address': Roswell, Georgia \u2192 1205 Holcomb Bridge Road, Roswell, GA 30076",
+    "'services_supported': [1 item(s)] \u2192 [6 item(s)]",
+    "'emergency_definition': [5 item(s)] \u2192 [7 item(s)]",
+    "emergency_routing_rules.'order': [2 item(s)] \u2192 [2 item(s)]",
+    "emergency_routing_rules.'fallback': dispatch has been paged and someone will call within fifteen minutes \u2192 Our dispatch team has been paged and a technician will contact you within fiftee\u2026",
+    "non_emergency_routing_rules.'action': null \u2192 Collect name, site address, description, and callback number. Confirm next-busin\u2026",
+    "non_emergency_routing_rules.'collect_fields': [0 item(s)] \u2192 [4 item(s)]",
+    "non_emergency_routing_rules.'notes': null \u2192 Route hospital after-hours calls to the emergency line even if the caller says i\u2026",
+    "call_transfer_rules.'timeout_seconds': null \u2192 45",
+    "call_transfer_rules.'retries': null \u2192 2",
+    "call_transfer_rules.'fail_message': null \u2192 Our dispatch team has been paged and a technician will contact you within fiftee\u2026",
+    "'integration_constraints': [2 item(s)] \u2192 [3 item(s)]",
+    "'after_hours_flow_summary': null \u2192 Route hospital after-hours calls to the emergency line, collect name, site addre\u2026",
+    "'questions_or_unknowns': [2 item(s)] \u2192 [1 item(s)]",
+    "'notes': null \u2192 Written documentation for call recordings required"
+  ],
+  "questions_resolved": [
+    "Software integrations specifics",
+    "call recording data handling"
+  ],
+  "questions_remaining": [
+    "Call recordings confirmation for insurance compliance"
+  ]
+}

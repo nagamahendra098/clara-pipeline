@@ -1,0 +1,25 @@
+{
+  "account_id": "ACC-004",
+  "from_version": "v1",
+  "to_version": "v2",
+  "updated_at": "2026-03-05T05:46:17.927843+00:00",
+  "change_count": 11,
+  "changes": [
+    "'services_supported': [1 item(s)] \u2192 [6 item(s)]",
+    "'emergency_definition': [6 item(s)] \u2192 [6 item(s)]",
+    "emergency_routing_rules.'primary_contact': null \u2192 On-call senior electrician",
+    "emergency_routing_rules.'order': [2 item(s)] \u2192 [2 item(s)]",
+    "emergency_routing_rules.'fallback': null \u2192 Log the call and send an email to sandra@apexelectrical.com",
+    "non_emergency_routing_rules.'notes': null \u2192 Normal flow",
+    "call_transfer_rules.'retries': null \u2192 2",
+    "call_transfer_rules.'fail_message': null \u2192 I was unable to reach our on-call team directly. Your emergency has been logged \u2026",
+    "'integration_constraints': [1 item(s)] \u2192 [3 item(s)]",
+    "'office_hours_flow_summary': null \u2192 Normal flow",
+    "'notes': null \u2192 Clara should be formal, not casual. Avoid phrases like 'no problem' or 'sure thi\u2026"
+  ],
+  "questions_resolved": [],
+  "questions_remaining": [
+    "timeout logic",
+    "AI script for data center clients"
+  ]
+}

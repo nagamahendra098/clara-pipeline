@@ -1,0 +1,107 @@
+{
+  "run_at": "2026-03-05T05:46:19.684858+00:00",
+  "pipeline": "both",
+  "results": [
+    {
+      "account_id": "ACC-001",
+      "version": "v1",
+      "memo_path": "./outputs/accounts\\ACC-001\\v1\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-001\\v1\\agent_spec.json",
+      "open_questions": 3,
+      "status": "success",
+      "pipeline": "A"
+    },
+    {
+      "account_id": "ACC-002",
+      "version": "v1",
+      "memo_path": "./outputs/accounts\\ACC-002\\v1\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-002\\v1\\agent_spec.json",
+      "open_questions": 2,
+      "status": "success",
+      "pipeline": "A"
+    },
+    {
+      "account_id": "ACC-003",
+      "version": "v1",
+      "memo_path": "./outputs/accounts\\ACC-003\\v1\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-003\\v1\\agent_spec.json",
+      "open_questions": 2,
+      "status": "success",
+      "pipeline": "A"
+    },
+    {
+      "account_id": "ACC-004",
+      "version": "v1",
+      "memo_path": "./outputs/accounts\\ACC-004\\v1\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-004\\v1\\agent_spec.json",
+      "open_questions": 2,
+      "status": "success",
+      "pipeline": "A"
+    },
+    {
+      "account_id": "ACC-005",
+      "version": "v1",
+      "memo_path": "./outputs/accounts\\ACC-005\\v1\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-005\\v1\\agent_spec.json",
+      "open_questions": 2,
+      "status": "success",
+      "pipeline": "A"
+    },
+    {
+      "account_id": "ACC-001",
+      "version": "v2",
+      "memo_path": "./outputs/accounts\\ACC-001\\v2\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-001\\v2\\agent_spec.json",
+      "changelog_path": "./outputs/accounts\\ACC-001\\v2\\changelog.json",
+      "changes_made": 16,
+      "questions_remaining": 1,
+      "status": "success",
+      "pipeline": "B"
+    },
+    {
+      "account_id": "ACC-002",
+      "version": "v2",
+      "memo_path": "./outputs/accounts\\ACC-002\\v2\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-002\\v2\\agent_spec.json",
+      "changelog_path": "./outputs/accounts\\ACC-002\\v2\\changelog.json",
+      "changes_made": 17,
+      "questions_remaining": 1,
+      "status": "success",
+      "pipeline": "B"
+    },
+    {
+      "account_id": "ACC-003",
+      "version": "v2",
+      "memo_path": "./outputs/accounts\\ACC-003\\v2\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-003\\v2\\agent_spec.json",
+      "changelog_path": "./outputs/accounts\\ACC-003\\v2\\changelog.json",
+      "changes_made": 13,
+      "questions_remaining": 1,
+      "status": "success",
+      "pipeline": "B"
+    },
+    {
+      "account_id": "ACC-004",
+      "version": "v2",
+      "memo_path": "./outputs/accounts\\ACC-004\\v2\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-004\\v2\\agent_spec.json",
+      "changelog_path": "./outputs/accounts\\ACC-004\\v2\\changelog.json",
+      "changes_made": 11,
+      "questions_remaining": 2,
+      "status": "success",
+      "pipeline": "B"
+    },
+    {
+      "account_id": "ACC-005",
+      "version": "v2",
+      "memo_path": "./outputs/accounts\\ACC-005\\v2\\account_memo.json",
+      "spec_path": "./outputs/accounts\\ACC-005\\v2\\agent_spec.json",
+      "changelog_path": "./outputs/accounts\\ACC-005\\v2\\changelog.json",
+      "changes_made": 16,
+      "questions_remaining": 1,
+      "status": "success",
+      "pipeline": "B"
+    }
+  ],
+  "errors": []
+}

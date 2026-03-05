@@ -1,0 +1,33 @@
+{
+  "account_id": "ACC-002",
+  "from_version": "v1",
+  "to_version": "v2",
+  "updated_at": "2026-03-05T05:46:14.995622+00:00",
+  "change_count": 17,
+  "changes": [
+    "'office_address': Sacramento, California \u2192 331 Commerce Drive, Sacramento, CA 95815",
+    "'services_supported': [2 item(s)] \u2192 [5 item(s)]",
+    "'emergency_definition': [2 item(s)] \u2192 [3 item(s)]",
+    "emergency_routing_rules.'primary_contact': null \u2192 Central station dispatch",
+    "emergency_routing_rules.'phone_numbers': [1 item(s)] \u2192 [1 item(s)]",
+    "emergency_routing_rules.'order': [1 item(s)] \u2192 [1 item(s)]",
+    "emergency_routing_rules.'fallback': call 911 if life safety emergency \u2192 Tell the caller: 'If this is a life-safety emergency, please hang up and call 91\u2026",
+    "non_emergency_routing_rules.'action': collect account number and callback \u2192 Collect information and log for callback next business day",
+    "non_emergency_routing_rules.'collect_fields': [1 item(s)] \u2192 [4 item(s)]",
+    "non_emergency_routing_rules.'notes': nuisance calls for system testing \u2192 Do not transfer to central station",
+    "call_transfer_rules.'timeout_seconds': null \u2192 10",
+    "call_transfer_rules.'fail_message': null \u2192 Wait 20 seconds then go to fallback",
+    "'integration_constraints': [1 item(s)] \u2192 [2 item(s)]",
+    "'after_hours_flow_summary': take message \u2192 Collect information and log for callback next business day",
+    "'office_hours_flow_summary': null \u2192 Transfer to central station dispatch",
+    "'questions_or_unknowns': [2 item(s)] \u2192 [1 item(s)]",
+    "'notes': null \u2192 System test calls - do not transfer to central station"
+  ],
+  "questions_resolved": [
+    "central station dispatch number",
+    "Alarm.com integration"
+  ],
+  "questions_remaining": [
+    "System test calls handling - do not transfer to central station, just collect information and log"
+  ]
+}

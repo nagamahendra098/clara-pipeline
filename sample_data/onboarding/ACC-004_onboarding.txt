@@ -1,0 +1,46 @@
+ONBOARDING CALL TRANSCRIPT — ACC-004
+Company: Apex Electrical Contractors
+Date: 2024-12-01
+Participants: Onboarding Specialist, Sandra Kim
+
+Specialist: Hi Sandra, let's finalize Apex Electrical's configuration.
+
+Sandra: Ready.
+
+Specialist: Business hours are seven to five Monday through Friday, Eastern?
+
+Sandra: Correct. Seven AM to five PM. We sometimes have Saturday crews but calls still go through the normal flow.
+
+Specialist: Office address confirmed as 1450 Powers Ferry Road, Marietta, GA 30067?
+
+Sandra: Yes.
+
+Specialist: Services?
+
+Sandra: Commercial electrical installation, industrial wiring, panel upgrades, emergency electrical service, generator installation and maintenance, data center electrical support.
+
+Specialist: Emergency definitions?
+
+Sandra: Complete power outage at a client site. Panel fault or tripped breakers causing shutdown. Exposed or sparking wiring. Electrical fire or smoke from electrical source. Data center UPS failure or generator failure. Any situation the caller describes as "safety risk."
+
+Specialist: Emergency routing?
+
+Sandra: On-call senior electrician at 678-555-0341. If no answer in 30 seconds, try backup dispatcher at 678-555-0287. If neither answers in another 30 seconds, log the call and send me an email at sandra@apexelectrical.com.
+
+Specialist: What should Clara say if both fail?
+
+Sandra: "I was unable to reach our on-call team directly. Your emergency has been logged and escalated to our operations director. You will receive a call back within fifteen minutes. If this involves immediate danger, please call 911."
+
+Specialist: Procore constraint?
+
+Sandra: Do not, under any circumstances, create anything in Procore from a call. All Procore entries are manual. Clara should never mention Procore to callers.
+
+Specialist: Transfer timeout?
+
+Sandra: Thirty seconds on the primary, thirty seconds on the backup, then escalation email.
+
+Specialist: Anything else?
+
+Sandra: Tone. Our data center clients are very professional. Clara should be formal, not casual. Avoid phrases like "no problem" or "sure thing."
+
+END OF TRANSCRIPT

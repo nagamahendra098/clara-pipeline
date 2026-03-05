@@ -1,0 +1,30 @@
+DEMO CALL TRANSCRIPT — ACC-003
+Company: ProTech HVAC Services
+Date: 2024-11-18
+Participants: Sales Rep (Clara Team), James Thornton (Owner)
+
+Sales Rep: Hi James, appreciate you taking the time. What's driving your interest in Clara?
+
+James: We're HVAC — commercial and residential. I'm a small operation, just me and three technicians. I get calls at all hours and I can't keep answering my personal cell phone. I need something that can handle after-hours calls professionally.
+
+Sales Rep: What kind of after-hours calls are emergencies for you?
+
+James: No heat in winter, especially if there are elderly people or kids. No AC in summer when it's really hot. Carbon monoxide detector going off. Complete system failures in commercial buildings. Anything that's a health or safety risk.
+
+Sales Rep: And who handles after-hours dispatch?
+
+James: That's just me right now. My cell is 404-555-0192. Eventually I want to add my lead tech Dave but that's not set up yet.
+
+Sales Rep: Business hours?
+
+James: Seven AM to six PM, Monday through Saturday. I'm in the Atlanta area, so Eastern time.
+
+Sales Rep: Software?
+
+James: I use ServiceTitan for scheduling. I'd love if calls could create tickets automatically but I need to think about that more.
+
+Sales Rep: Understood. We'll confirm during onboarding. Anything else?
+
+James: I want callers to know our service area. We only cover Metro Atlanta — Fulton, DeKalb, Cobb, Gwinnett counties. If someone's calling from outside that area I want the AI to politely let them know.
+
+END OF TRANSCRIPT

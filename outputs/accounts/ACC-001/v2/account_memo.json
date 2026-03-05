@@ -1,0 +1,71 @@
+{
+  "account_id": "ACC-001",
+  "version": "v2",
+  "extracted_at": "2026-03-05T05:46:13.518052+00:00",
+  "source": "demo_call + onboarding_call",
+  "company_name": "Pinnacle Fire Protection, Inc.",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "07:30",
+    "end": "17:00",
+    "timezone": "Eastern"
+  },
+  "office_address": "422 Industrial Blvd, Atlanta, GA 30318",
+  "services_supported": [
+    "fire sprinkler systems",
+    "fire alarm systems",
+    "suppression systems",
+    "annual inspections",
+    "new installation"
+  ],
+  "emergency_definition": [
+    "Active sprinkler discharge or leak",
+    "fire alarm activation that can't be silenced remotely",
+    "suppression system discharge",
+    "reports of smoke or visible fire at a client site"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "on-call dispatcher",
+    "phone_numbers": [
+      "404-555-0147",
+      "404-555-0263"
+    ],
+    "order": [
+      "on-call dispatcher cell",
+      "backup line"
+    ],
+    "fallback": "I've paged our emergency dispatch team and someone will call you back within ten minutes."
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect information",
+    "collect_fields": [
+      "name",
+      "phone number",
+      "property address",
+      "brief description of the issue"
+    ],
+    "notes": "tell them someone will call back during business hours"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 45,
+    "retries": null,
+    "fail_message": "someone will call back quickly"
+  },
+  "integration_constraints": [
+    "never create a sprinkler job directly from a call",
+    "all sprinkler jobs must be initiated by our office team after review",
+    "for fire alarm jobs, those can be auto-created in ServiceTrade with job type equals emergency fire alarm"
+  ],
+  "after_hours_flow_summary": "collect information and tell them someone will call back during business hours",
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "handling of hospital or healthcare facility mentions is an automatic escalation to emergency, but exact implementation details are unclear"
+  ],
+  "notes": "if a caller mentions a hospital or healthcare facility, that automatically escalates to emergency regardless of what they describe"
+}

@@ -1,0 +1,59 @@
+{
+  "account_id": "ACC-001",
+  "version": "v1",
+  "extracted_at": "2026-03-05T05:46:06.701568+00:00",
+  "source": "demo_call",
+  "company_name": "Pinnacle Fire Protection, Inc.",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "07:00",
+    "end": "17:00",
+    "timezone": "Eastern"
+  },
+  "office_address": "Atlanta, Georgia",
+  "services_supported": [
+    "sprinkler installation",
+    "fire alarm systems",
+    "annual inspections"
+  ],
+  "emergency_definition": [
+    "sprinkler head breaks",
+    "water pouring everywhere",
+    "sprinkler leaking or activated",
+    "fire alarm going off uncontrolled",
+    "suppression system discharge"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": null,
+    "phone_numbers": [],
+    "order": [],
+    "fallback": null
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect info and call back",
+    "collect_fields": [],
+    "notes": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retries": null,
+    "fail_message": "someone will call back quickly"
+  },
+  "integration_constraints": [
+    "never create sprinkler jobs from a phone call"
+  ],
+  "after_hours_flow_summary": "transfer call to on-call technician",
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "exact business hours start time",
+    "on-call list details",
+    "ServiceTrade integration details"
+  ],
+  "notes": null
+}

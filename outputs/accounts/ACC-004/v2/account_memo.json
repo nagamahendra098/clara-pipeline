@@ -1,0 +1,70 @@
+{
+  "account_id": "ACC-004",
+  "version": "v2",
+  "extracted_at": "2026-03-05T05:46:17.927843+00:00",
+  "source": "demo_call + onboarding_call",
+  "company_name": "Apex Electrical Contractors",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "07:00",
+    "end": "17:00",
+    "timezone": "Eastern"
+  },
+  "office_address": "1450 Powers Ferry Road, Marietta, GA 30067",
+  "services_supported": [
+    "Commercial electrical installation",
+    "Industrial wiring",
+    "Panel upgrades",
+    "Emergency electrical service",
+    "Generator installation and maintenance",
+    "Data center electrical support"
+  ],
+  "emergency_definition": [
+    "Complete power outage at a client site",
+    "Panel fault or tripped breakers causing shutdown",
+    "Exposed or sparking wiring",
+    "Electrical fire or smoke from electrical source",
+    "Data center UPS failure or generator failure",
+    "Any situation the caller describes as 'safety risk'"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "On-call senior electrician",
+    "phone_numbers": [
+      "678-555-0341",
+      "678-555-0287"
+    ],
+    "order": [
+      "On-call senior electrician",
+      "Backup dispatcher"
+    ],
+    "fallback": "Log the call and send an email to sandra@apexelectrical.com"
+  },
+  "non_emergency_routing_rules": {
+    "action": null,
+    "collect_fields": [],
+    "notes": "Normal flow"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "retries": 2,
+    "fail_message": "I was unable to reach our on-call team directly. Your emergency has been logged and escalated to our operations director. You will receive a call back within fifteen minutes. If this involves immediate danger, please call 911."
+  },
+  "integration_constraints": [
+    "Do not create anything in Procore from a call",
+    "All Procore entries are manual",
+    "Clara should never mention Procore to callers"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": "Normal flow",
+  "questions_or_unknowns": [
+    "timeout logic",
+    "AI script for data center clients"
+  ],
+  "notes": "Clara should be formal, not casual. Avoid phrases like 'no problem' or 'sure thing'."
+}

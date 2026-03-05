@@ -1,0 +1,42 @@
+ONBOARDING CALL TRANSCRIPT — ACC-005
+Company: AquaShield Sprinkler Co.
+Date: 2024-12-02
+Participants: Onboarding Specialist, Tom Valez
+
+Specialist: Hi Tom, AquaShield onboarding. Let's go.
+
+Tom: Ready.
+
+Specialist: Business hours — Monday through Friday seven-thirty to five, Eastern?
+
+Tom: Correct. And I want to add: we have a Saturday morning shift from eight to noon for hospital clients only.
+
+Specialist: Noted. Office address?
+
+Tom: Twelve-oh-five Holcomb Bridge Road, Roswell, GA 30076.
+
+Specialist: Services?
+
+Tom: Commercial fire sprinkler installation, sprinkler inspection and testing, backflow preventer installation and testing, wet and dry system maintenance, fire pump testing. And hospital system specialization.
+
+Specialist: Emergency definitions?
+
+Tom: Active sprinkler discharge anywhere. Broken sprinkler head with water flow. Backflow preventer failure causing system pressure loss. Main drain malfunction. For hospital accounts — any wet system anomaly, any pressure reading outside normal range, any activation regardless of cause.
+
+Specialist: Emergency routing?
+
+Tom: Primary emergency line: 770-555-0198. Backup: 770-555-0254. If both fail after 45 seconds each, Clara says: "Our dispatch team has been paged and a technician will contact you within fifteen minutes." Do not tell them to call 911 unless they say it's a fire.
+
+Specialist: ServiceTrade rules?
+
+Tom: Never create a sprinkler job from a phone call. Never. All jobs go through the office team. For hospital accounts specifically — flag them with tag "HOSPITAL-PRIORITY" in the log. Route hospital after-hours calls to the emergency line even if the caller says it's non-urgent.
+
+Specialist: Non-emergency after-hours?
+
+Tom: Collect name, site address, description, and callback number. Confirm next-business-day follow-up.
+
+Specialist: Anything else?
+
+Tom: Call recordings confirmation — I need written documentation that calls are recorded for insurance compliance. Please send that separately.
+
+END OF TRANSCRIPT

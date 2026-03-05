@@ -1,0 +1,42 @@
+DEMO CALL TRANSCRIPT — ACC-001
+Company: Pinnacle Fire Protection, Inc.
+Date: 2024-11-14
+Participants: Sales Rep (Clara Team), Mike Hartley (Operations Manager)
+
+Sales Rep: Hi Mike, thanks for joining today. Can you tell me about the challenges you're facing with inbound calls?
+
+Mike: Sure. We're a fire protection company — sprinkler installation, fire alarm systems, and annual inspections. About 12 technicians in the field. Our main problem is after-hours calls. We get emergency calls — sprinkler head breaks, water pouring everywhere — and our answering service can't tell the difference between an emergency and someone calling to schedule a routine inspection.
+
+Sales Rep: What does an emergency look like for your team specifically?
+
+Mike: Emergency is anything actively causing damage or could cause damage. Sprinkler leaking or activated, fire alarm going off uncontrolled, suppression system discharge. Normal stuff like scheduling a routine inspection — that's not an emergency, we just collect info and call back.
+
+Sales Rep: Do you have an on-call technician for after-hours emergencies?
+
+Mike: Yeah, we have an on-call rotation. The dispatcher has the on-call list. The idea would be to transfer the call to whoever's on call that week.
+
+Sales Rep: What about your business hours?
+
+Mike: Monday through Friday. I'd have to confirm exact times but roughly seven to five, Eastern time. Sometimes closer to seven-thirty but we can nail that down during onboarding.
+
+Sales Rep: Are you integrated with any field service software?
+
+Mike: We use ServiceTrade. I think we'd want the AI to log calls there, but I'm not sure how that works yet. We also have some rules about ServiceTrade — we never create sprinkler jobs from a phone call. Those have to go through a formal process. I'll explain during onboarding.
+
+Sales Rep: Got it. What happens if the on-call person doesn't pick up?
+
+Mike: That's a good question. We'd want the caller told someone will call back quickly. The event should be logged.
+
+Sales Rep: We set a timeout — typically 60 seconds — before Clara gives up on the transfer. We'll configure the exact fallback during onboarding.
+
+Mike: That sounds right.
+
+Sales Rep: Where are you based?
+
+Mike: Atlanta, Georgia.
+
+Sales Rep: Great — so Eastern time. Anything else before we wrap up?
+
+Mike: I don't think so. Looking forward to onboarding.
+
+END OF TRANSCRIPT
