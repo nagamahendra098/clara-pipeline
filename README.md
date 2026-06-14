@@ -40,6 +40,7 @@ Transcript (demo or onboarding)
 - Prompt generation is pure template logic — deterministic, zero LLM cost
 - Idempotent: re-running Pipeline A regenerates v1 without touching v2
 - Re-running Pipeline B regenerates v2 from the same v1 + transcript inputs
+- 
 
 ---
 
